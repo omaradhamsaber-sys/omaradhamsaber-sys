@@ -1,314 +1,231 @@
 
-<!-- POP 101 | CYBER INTELLIGENCE SYSTEM V3.0 -->
+<!-- POP 101 | CYBER INTELLIGENCE V4.0 -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:003B46,100:00FF9C&height=260&section=header&text=OMAR%20ADHAM%20SABER&fontSize=40&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=POP%20101%20%2F%2F%20CYBER%20INTELLIGENCE%20SYSTEM&descSize=16&descAlignY=60"/>
+<img src="./cyber-header.svg" width="100%" alt="POP 101 Cyber Intelligence System"/>
 
-<img width="100%" height="160" src="https://media.giphy.com/media/3o7TKSjRrfIPjeiVyM/giphy.gif" alt="Cyber Matrix Animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=1000&color=00B894&center=true&vCenter=true&width=850&lines=INITIALIZING+POP+101...;ARTIFICIAL+INTELLIGENCE;DATA+SCIENCE+%26+ANALYTICS;FOUNDER+%26+CEO+OF+101+TECHNOLOGY;BUILD.+LEARN.+INNOVATE." alt="Animated Introduction"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=23&duration=2500&pause=800&color=00FF9C&center=true&vCenter=true&width=850&height=65&lines=%3E+INITIALIZING+POP+101...;%3E+LOADING+ARTIFICIAL+INTELLIGENCE...;%3E+PROCESSING+DATA+STREAMS...;%3E+FOUNDER+OF+101+TECHNOLOGY;%3E+SYSTEM+ONLINE.+WELCOME." alt="System Boot Animation"/>
-
-<br/>
-
-![System](https://img.shields.io/badge/SYSTEM-ONLINE-00FF9C?style=for-the-badge&labelColor=050A10)
-![Version](https://img.shields.io/badge/VERSION-3.0-00D9FF?style=for-the-badge&labelColor=050A10)
-![Identity](https://img.shields.io/badge/IDENTITY-POP_101-00FF9C?style=for-the-badge&labelColor=050A10)
-
-<br/>
+![System](https://img.shields.io/badge/SYSTEM-ONLINE-00B894?style=for-the-badge&labelColor=080D14)
+![Version](https://img.shields.io/badge/VERSION-4.0-00BFFF?style=for-the-badge&labelColor=080D14)
+![Identity](https://img.shields.io/badge/IDENTITY-POP_101-00B894?style=for-the-badge&labelColor=080D14)
 
 ![Views](https://komarev.com/ghpvc/?username=omaradhamsaber-sys&base=101&label=VIEWS+WITH+101+BASE&color=008F65&style=for-the-badge)
-![Followers](https://img.shields.io/github/followers/omaradhamsaber-sys?style=for-the-badge&logo=github&color=008F65&labelColor=050A10)
-![Stars](https://img.shields.io/github/stars/omaradhamsaber-sys?style=for-the-badge&color=008F65&labelColor=050A10)
+![Followers](https://img.shields.io/github/followers/omaradhamsaber-sys?style=for-the-badge&logo=github&color=008F65)
+![Stars](https://img.shields.io/github/stars/omaradhamsaber-sys?style=for-the-badge&color=008F65)
 
-<sub>Visitor counter includes a symbolic starting offset of 101.</sub>
+<sub>Profile counter includes a symbolic starting offset of 101.</sub>
 
 </div>
 
 ---
 
-## 01 // SYSTEM INITIALIZATION
+## 01 // SYSTEM IDENTITY
 
-```console
-$ boot pop101.intelligence
-
-[ OK ] Identity loaded
-[ OK ] Developer environment initialized
-[ OK ] Artificial intelligence learning module ready
-[ OK ] Data science module ready
-[ OK ] Entrepreneurship module activated
-[ OK ] 101 Technology identity loaded
-
-SYSTEM STATUS: ONLINE
-MISSION: BUILD THE FUTURE
-```
-
----
-
-## 02 // HUMAN INTELLIGENCE PROFILE
-
-```python
-class POP101:
-
-    def __init__(self):
-
-        self.name = "Omar Adham Saber"
-        self.alias = "BOB / POP"
-        self.location = "Cairo, Egypt"
-
-        self.education = {
-            "university": "SU TECH University",
-            "major": "Data Science & AI"
-        }
-
-        self.professional_identity = {
-            "position": "Founder & CEO",
-            "company": "101 Technology"
-        }
-
-        self.interests = [
-            "Artificial Intelligence",
-            "Data Science",
-            "Machine Learning",
-            "Software Engineering",
-            "Cloud Computing",
-            "Technology Entrepreneurship"
-        ]
-
-        self.mission = "Build. Learn. Innovate."
-
-    def mindset(self):
-        return "Continuous learning. Continuous evolution."
+```yaml
+NAME: Omar Adham Saber
+ALIAS: POP
+LOCATION: Cairo, Egypt
+UNIVERSITY: SU TECH University
+SPECIALIZATION: Data Science & Artificial Intelligence
+POSITION: Founder & CEO
+COMPANY: 101 Technology
+MISSION: Building the Future Through Technology
 ```
 
 I am a Data Science and Artificial Intelligence student, technology entrepreneur, and Founder & CEO of **101 Technology**.
 
-My vision is to combine data, artificial intelligence, software engineering, and business to develop technology that creates meaningful real-world impact.
+My ambition is to combine artificial intelligence, data science, software engineering, and entrepreneurship to create meaningful technological solutions.
 
-> Intelligence is not a destination. It is a continuous process of learning, building, and evolving.
+I believe in discipline, consistency, innovation, and continuous development.
+
+> The future belongs to those who build it.
 
 ---
 
-## 03 // ARTIFICIAL INTELLIGENCE CORE
+## 02 // ARTIFICIAL INTELLIGENCE
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=23&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=ARTIFICIAL+INTELLIGENCE;NEURAL+NETWORKS;MACHINE+LEARNING;THE+FUTURE+IS+INTELLIGENT" alt="AI Animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00B894&center=true&vCenter=true&width=700&lines=NEURAL+NETWORKS;MACHINE+LEARNING;ARTIFICIAL+INTELLIGENCE;INTELLIGENT+AUTOMATION"/>
 
-<br/>
-
-<img src="https://img.shields.io/badge/AI-ARTIFICIAL_INTELLIGENCE-00BFA5?style=for-the-badge&logo=openai&logoColor=white&labelColor=050A10"/>
-
-<br/><br/>
-
-<img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,opencv&theme=dark&perline=4" alt="AI Technologies of Interest"/>
+<img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,opencv&theme=dark" alt="AI Technology Learning Roadmap"/>
 
 </div>
 
-### Intelligence Learning Modules
+### Intelligence Roadmap
 
-| MODULE | FIELD | STATUS |
+| MODULE | SPECIALIZATION | STATUS |
 |:---|:---|:---|
 | AI_001 | Artificial Intelligence | Learning |
 | AI_002 | Machine Learning | Exploring |
 | AI_003 | Neural Networks | Exploring |
-| AI_004 | Deep Learning | Learning Roadmap |
-| AI_005 | Computer Vision | Learning Roadmap |
+| AI_004 | Deep Learning | Roadmap |
+| AI_005 | Computer Vision | Roadmap |
 | AI_006 | Intelligent Automation | Developing |
 
 ---
 
-## 04 // DATA SCIENCE ENGINE
+## 03 // DATA SCIENCE ENGINE
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2200&pause=800&color=00FF9C&center=true&vCenter=true&width=700&lines=INGESTING+DATA...;CLEANING+DATA...;ANALYZING+PATTERNS...;TRANSFORMING+DATA+INTO+INTELLIGENCE..." alt="Data Processing Animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=700&color=0099CC&center=true&vCenter=true&width=800&lines=COLLECTING+DATA...;CLEANING+DATA...;ANALYZING+PATTERNS...;GENERATING+INSIGHTS..."/>
 
-<br/>
-
-![Python](https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/PANDAS-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NUMPY-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Jupyter](https://img.shields.io/badge/JUPYTER-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 
 </div>
 
 ```text
-              RAW DATA
-                 |
-                 v
-       +-------------------+
-       |  DATA COLLECTION  |
-       +-------------------+
-                 |
-                 v
-       +-------------------+
-       |  DATA CLEANSING   |
-       +-------------------+
-                 |
-                 v
-       +-------------------+
-       |   DATA ANALYSIS   |
-       +-------------------+
-                 |
-                 v
-       +-------------------+
-       |   INTELLIGENCE    |
-       +-------------------+
-                 |
-                 v
-          MEANINGFUL INSIGHT
+RAW DATA
+   |
+   v
+[ DATA COLLECTION ]
+   |
+   v
+[ DATA CLEANSING ]
+   |
+   v
+[ DATA ANALYSIS ]
+   |
+   v
+[ MEANINGFUL INSIGHTS ]
 ```
 
 ---
 
-## 05 // DEVELOPMENT ENVIRONMENT
+## 04 // TECH STACK
 
 <div align="center">
 
-### Programming Languages & Web Technologies
+### Programming & Development
 
-<img src="https://skillicons.dev/icons?i=python,cpp,html,css&theme=dark&perline=4"/>
+<img src="https://skillicons.dev/icons?i=python,cpp,html,css,vscode,git,github&theme=dark&perline=7"/>
 
-### Developer Tools
+### Future Technology Roadmap
 
-<img src="https://skillicons.dev/icons?i=vscode,git,github,windows&theme=dark&perline=4"/>
-
-### Technology Roadmap
-
-<img src="https://skillicons.dev/icons?i=js,mysql,docker,linux,aws,azure&theme=dark&perline=6"/>
+<img src="https://skillicons.dev/icons?i=js,mysql,linux,docker,aws,azure&theme=dark&perline=6"/>
 
 </div>
 
-| DOMAIN | CURRENT FOCUS |
+| DOMAIN | TECHNICAL FOCUS |
 |:---|:---|
 | Programming | Python & C++ |
-| Data Science | Data Processing & Analysis |
-| Artificial Intelligence | AI Fundamentals |
 | Web Development | HTML & CSS |
+| Data Science | Analysis & Data Cleansing |
 | Computer Science | Data Structures & Algorithms |
-| Automation | Python & Desktop Systems |
-| Cloud | Infrastructure & Cloud Fundamentals |
+| AI | Artificial Intelligence Fundamentals |
+| Automation | Python Desktop Automation |
+| Cloud Computing | Learning Roadmap |
 
 ---
 
-## 06 // 101 TECHNOLOGY
+## 05 // 101 TECHNOLOGY
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:050A10,50:003B46,100:050A10&height=160&text=101%20TECHNOLOGY&fontSize=45&fontColor=00FF9C&animation=fadeIn&desc=WE%20BUILD%20YOUR%20DIGITAL%20PRESENCE&descSize=15&descAlignY=76"/>
+# 101 TECHNOLOGY
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&pause=1000&color=00FF9C&center=true&vCenter=true&width=700&lines=BUILDING+DIGITAL+SOLUTIONS;EMPOWERING+BUSINESSES;TRANSFORMING+IDEAS+INTO+TECHNOLOGY;WE+BUILD+YOUR+DIGITAL+PRESENCE"/>
+### WE BUILD YOUR DIGITAL PRESENCE
 
-### Founder & Chief Executive Officer
-
-![Founder](https://img.shields.io/badge/POSITION-FOUNDER_%26_CEO-00BFA5?style=for-the-badge&labelColor=050A10)
-![Innovation](https://img.shields.io/badge/FOCUS-INNOVATION-00D9FF?style=for-the-badge&labelColor=050A10)
+![Role](https://img.shields.io/badge/ROLE-FOUNDER_%26_CEO-00B894?style=for-the-badge&labelColor=080D14)
+![Industry](https://img.shields.io/badge/INDUSTRY-TECHNOLOGY-0099CC?style=for-the-badge&labelColor=080D14)
 
 </div>
 
-**101 Technology** is focused on helping businesses grow through accessible digital solutions and professional technology services.
+101 Technology focuses on helping businesses establish a stronger digital presence through accessible technology solutions.
 
 ### Core Services
 
-- Professional Website Development
+- Website Development
 - Frontend & Backend Development
 - Website Modernization
 - Database Solutions
 - Digital Business Solutions
 - Technical Support
-- Digital Presence Development
+
+### Mission
+
+To make technology accessible and help businesses grow through innovation and meaningful digital solutions.
 
 ---
 
-## 07 // PROJECT DATABASE
+## 06 // PROJECT DATABASE
 
-```console
-$ query projects --all
-> Loading personal, academic and business portfolio...
-```
+| ID | PROJECT | CATEGORY |
+|:---|:---|:---|
+| 001 | **101 Technology** | Technology Entrepreneurship |
+| 002 | **JARVIS** | Personal AI & Desktop Automation |
+| 003 | **UniGuide GP** | Academic Intelligence |
+| 004 | **Hexamatrix** | Web Development |
+| 005 | **Dar Al Khair** | Retail Technology |
+| 006 | **Safe Sudoku** | Technology Project |
+| 007 | **Reading World** | Book Recommendation Concept |
 
-| ID | PROJECT | CATEGORY | STATUS |
-|:---|:---|:---|:---|
-| 001 | 101 Technology | Entrepreneurship | Active |
-| 002 | JARVIS | AI & Desktop Automation | Development |
-| 003 | UniGuide GP | Academic Intelligence | Academic Project |
-| 004 | Hexamatrix | Web Development | Client Project |
-| 005 | Dar Al Khair | Retail Technology | Business Project |
-| 006 | Safe Sudoku | Technology Project | Portfolio |
-| 007 | Reading World | Book Recommendations | Concept |
-
-> Source code, documentation and demonstrations will be published when ready and authorized.
+> Projects represent different stages of development. Documentation and source code will be published when ready and authorized.
 
 ---
 
-## 08 // LIVE GITHUB TELEMETRY
+## 07 // GITHUB TELEMETRY
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=omaradhamsaber-sys&show_icons=true&bg_color=050A10&title_color=00FF9C&text_color=FFFFFF&icon_color=00D9FF&border_color=004D40&rank_icon=github" alt="GitHub Statistics"/>
+<img src="https://github-readme-stats.vercel.app/api?username=omaradhamsaber-sys&show_icons=true&theme=github_dark&title_color=00FF9C&icon_color=00BFFF&hide_border=true" alt="GitHub Statistics" width="49%"/>
 
-<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=omaradhamsaber-sys&layout=compact&bg_color=050A10&title_color=00FF9C&text_color=FFFFFF&border_color=004D40" alt="Programming Languages"/>
-
-<br/><br/>
-
-<img width="85%" src="https://streak-stats.demolab.com?user=omaradhamsaber-sys&background=050A10&border=004D40&stroke=00FF9C&ring=00D9FF&fire=00FF9C&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=00FF9C&sideLabels=00D9FF&dates=8B949E" alt="GitHub Streak"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=omaradhamsaber-sys&layout=compact&theme=github_dark&title_color=00FF9C&hide_border=true" alt="Programming Languages" width="40%"/>
 
 <br/><br/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=omaradhamsaber-sys&bg_color=050A10&color=00FF9C&line=00D9FF&point=FFFFFF&area=true&hide_border=true" alt="GitHub Activity Graph"/>
+<img src="https://streak-stats.demolab.com?user=omaradhamsaber-sys&theme=github-dark-blue&hide_border=true&ring=00FF9C&fire=00FF9C" alt="GitHub Streak"/>
 
-<br/>
+<br/><br/>
 
-[![Repositories](https://img.shields.io/badge/ACCESS-REPOSITORIES-00BFA5?style=for-the-badge&logo=github&labelColor=050A10)](https://github.com/omaradhamsaber-sys?tab=repositories)
+[![Repositories](https://img.shields.io/badge/ACCESS-REPOSITORIES-008F65?style=for-the-badge&logo=github)](https://github.com/omaradhamsaber-sys?tab=repositories)
 
-[![Contributions](https://img.shields.io/badge/ACCESS-LIVE_CONTRIBUTIONS-00BFA5?style=for-the-badge&logo=github&labelColor=050A10)](https://github.com/omaradhamsaber-sys)
+[![Activity](https://img.shields.io/badge/ACCESS-LIVE_ACTIVITY-0099CC?style=for-the-badge&logo=github)](https://github.com/omaradhamsaber-sys)
 
 </div>
 
 ---
 
-## 09 // CONTRIBUTION SNAKE SYSTEM
+## 08 // CONTRIBUTION SNAKE
 
 <div align="center">
 
-<img width="100%" src="https://raw.githubusercontent.com/omaradhamsaber-sys/omaradhamsaber-sys/output/github-snake.svg" alt="Animated GitHub Contributions"/>
+<img src="https://raw.githubusercontent.com/omaradhamsaber-sys/omaradhamsaber-sys/output/github-snake.svg" width="100%" alt="Animated GitHub Contributions"/>
 
 </div>
 
 ---
 
-## 10 // FUTURE INTELLIGENCE ROADMAP
+## 09 // FUTURE OBJECTIVES
 
 ```text
-[01] ADVANCE DATA SCIENCE KNOWLEDGE
-[02] DEVELOP ARTIFICIAL INTELLIGENCE SKILLS
-[03] EXPLORE MACHINE LEARNING
-[04] BUILD RELIABLE SOFTWARE
+[01] ADVANCE ARTIFICIAL INTELLIGENCE KNOWLEDGE
+[02] MASTER DATA SCIENCE FUNDAMENTALS
+[03] BUILD RELIABLE SOFTWARE SOLUTIONS
+[04] DEVELOP INTELLIGENT AUTOMATION
 [05] EXPAND CLOUD COMPUTING KNOWLEDGE
-[06] DEVELOP INTELLIGENT AUTOMATION
-[07] GROW 101 TECHNOLOGY
-[08] CONTRIBUTE TO OPEN SOURCE
-[09] BUILD MEANINGFUL INNOVATION
+[06] GROW 101 TECHNOLOGY
+[07] CONTRIBUTE TO OPEN SOURCE
+[08] CONTINUOUS LEARNING AND INNOVATION
 ```
 
 ---
 
-## 11 // COMMUNICATION PROTOCOL
+## 10 // COMMUNICATION PROTOCOL
 
 <div align="center">
 
-<a href="mailto:omaradhamsaber@gmail.com">
-<img src="https://img.shields.io/badge/GMAIL-ESTABLISH_CONTACT-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=050A10"/>
-</a>
+[![Gmail](https://img.shields.io/badge/GMAIL-CONTACT_ME-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:omaradhamsaber@gmail.com)
 
-<a href="https://github.com/omaradhamsaber-sys">
-<img src="https://img.shields.io/badge/GITHUB-CONNECT-00BFA5?style=for-the-badge&logo=github&logoColor=white&labelColor=050A10"/>
-</a>
+[![GitHub](https://img.shields.io/badge/GITHUB-CONNECT-008F65?style=for-the-badge&logo=github&logoColor=white)](https://github.com/omaradhamsaber-sys)
 
-<br/><br/>
-
-**Open to professional opportunities, collaboration, innovation and continuous learning.**
+**Open to collaboration, professional opportunities, and innovation.**
 
 </div>
 
@@ -316,18 +233,12 @@ $ query projects --all
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=23&duration=2600&pause=1000&color=00FF9C&center=true&vCenter=true&width=800&lines=THE+FUTURE+IS+BUILT.;NOT+WAITED+FOR.;BUILD.+LEARN.+INNOVATE.;END+OF+TRANSMISSION." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=1000&color=00B894&center=true&vCenter=true&width=750&lines=BUILD+THE+FUTURE.;LEARN.+BUILD.+INNOVATE.;SYSTEM+ONLINE.;POP+101+TECHNOLOGY."/>
 
-```console
-[ SYSTEM STATUS: ONLINE ]
-[ MISSION STATUS: IN PROGRESS ]
-[ NEXT OBJECTIVE: CONTINUOUS EVOLUTION ]
-```
+# POP 101 TECHNOLOGY
 
-# BOB 101 TECHNOLOGY
+**DISCIPLINE • INTELLIGENCE • INNOVATION**
 
-**DISCIPLINE // INTELLIGENCE // INNOVATION**
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:003B46,100:00FF9C&height=150&section=footer"/>
+© Omar Adham Saber
 
 </div>
