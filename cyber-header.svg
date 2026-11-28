@@ -1,0 +1,183 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="340" viewBox="0 0 900 340">
+
+  <title>POP 101 Cyber Intelligence</title>
+
+  <defs>
+    <radialGradient id="background">
+      <stop offset="0%" stop-color="#103133"/>
+      <stop offset="100%" stop-color="#050A10"/>
+    </radialGradient>
+
+    <pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse">
+      <path d="M25 0H0V25" fill="none" stroke="#12302F" stroke-width="0.6"/>
+    </pattern>
+
+    <linearGradient id="scan">
+      <stop offset="0%" stop-color="#00FF9C" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00FF9C" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#00FF9C" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+
+  <rect width="900" height="340" rx="12" fill="url(#background)"/>
+  <rect width="900" height="340" rx="12" fill="url(#grid)"/>
+
+  <rect x="1" y="1" width="898" height="338" rx="12"
+        fill="none" stroke="#176357"/>
+
+  <!-- Animated scan line -->
+
+  <rect x="0" y="0" width="900" height="45" fill="url(#scan)">
+    <animate attributeName="y" from="0" to="295"
+             dur="6s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- System status -->
+
+  <g font-family="monospace" font-size="11" fill="#00FF9C">
+    <text x="25" y="27">POP_101 // SYSTEM ONLINE</text>
+    <text x="875" y="27" text-anchor="end">NEURAL ENGINE / V4.0</text>
+  </g>
+
+  <!-- Neural core -->
+
+  <g fill="none" stroke="#00E5BA">
+
+    <circle cx="450" cy="110" r="69" opacity="0.25"/>
+
+    <circle cx="450" cy="110" r="58"
+            stroke-width="1.5" stroke-dasharray="12 7">
+      <animateTransform attributeName="transform"
+          type="rotate"
+          from="0 450 110"
+          to="360 450 110"
+          dur="14s"
+          repeatCount="indefinite"/>
+    </circle>
+
+    <circle cx="450" cy="110" r="49" opacity="0.5"
+            stroke-dasharray="3 5">
+      <animateTransform attributeName="transform"
+          type="rotate"
+          from="360 450 110"
+          to="0 450 110"
+          dur="10s"
+          repeatCount="indefinite"/>
+    </circle>
+
+    <path d="M450 59L405 86L405 134L450 161L495 134L495 86Z
+             M450 59V110
+             M405 86L450 110
+             M405 134L450 110
+             M495 86L450 110
+             M495 134L450 110
+             M450 110V161"
+          stroke-width="1.2"/>
+
+  </g>
+
+  <!-- Pulsing neural nodes -->
+
+  <g fill="#00FF9C">
+
+    <circle cx="450" cy="59" r="4">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
+    </circle>
+
+    <circle cx="405" cy="86" r="4"/>
+    <circle cx="405" cy="134" r="4"/>
+    <circle cx="450" cy="161" r="4"/>
+    <circle cx="495" cy="134" r="4"/>
+    <circle cx="495" cy="86" r="4"/>
+
+  </g>
+
+  <text x="450" y="119" text-anchor="middle"
+        font-family="monospace" font-size="25"
+        font-weight="bold" fill="#FFFFFF">AI</text>
+
+  <!-- Data transmission circuits -->
+
+  <g fill="none" stroke="#00D9FF" opacity="0.45">
+    <path d="M30 60H150L200 108H350"/>
+    <path d="M30 150H170L210 128H350"/>
+    <path d="M550 108H700L750 60H870"/>
+    <path d="M550 128H700L750 150H870"/>
+  </g>
+
+  <!-- Animated data packets -->
+
+  <circle r="4" fill="#00FF9C">
+    <animateMotion path="M30 60H150L200 108H350"
+        dur="2s" repeatCount="indefinite"/>
+  </circle>
+
+  <circle r="3" fill="#00D9FF">
+    <animateMotion path="M30 150H170L210 128H350"
+        dur="3s" repeatCount="indefinite"/>
+  </circle>
+
+  <circle r="4" fill="#00FF9C">
+    <animateMotion path="M550 108H700L750 60H870"
+        dur="2.5s" repeatCount="indefinite"/>
+  </circle>
+
+  <circle r="3" fill="#00D9FF">
+    <animateMotion path="M870 150H750L700 128H550"
+        dur="3s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Binary streams -->
+
+  <g font-family="monospace" font-size="11" fill="#00FF9C">
+    <text x="28" y="181">01001001 01000001</text>
+    <text x="872" y="181" text-anchor="end">10101010 00110101</text>
+    <animate attributeName="opacity"
+             values="0.2;0.8;0.2"
+             dur="2s" repeatCount="indefinite"/>
+  </g>
+
+  <!-- Main identity -->
+
+  <text x="450" y="222"
+        text-anchor="middle"
+        font-family="monospace"
+        font-size="34"
+        font-weight="bold"
+        fill="#FFFFFF">OMAR ADHAM SABER</text>
+
+  <text x="450" y="249"
+        text-anchor="middle"
+        font-family="monospace"
+        font-size="13"
+        letter-spacing="2"
+        fill="#00D9FF">DATA SCIENCE / AI / ENTREPRENEURSHIP</text>
+
+  <text x="450" y="282"
+        text-anchor="middle"
+        font-family="monospace"
+        font-size="20"
+        font-weight="bold"
+        fill="#00FF9C">POP 101 TECHNOLOGY</text>
+
+  <!-- Animated loading bar -->
+
+  <rect x="40" y="307" width="820" height="3" rx="1.5" fill="#12302F"/>
+
+  <rect x="40" y="307" width="0" height="3" rx="1.5" fill="#00FF9C">
+    <animate attributeName="width"
+             values="0;820;820;0"
+             keyTimes="0;0.8;0.95;1"
+             dur="5s"
+             repeatCount="indefinite"/>
+  </rect>
+
+  <text x="450" y="328" text-anchor="middle"
+        font-family="monospace" font-size="9"
+        letter-spacing="3"
+        fill="#638F8A">BUILD / LEARN / INNOVATE</text>
+
+</svg>
